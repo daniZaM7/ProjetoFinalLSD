@@ -1,0 +1,14 @@
+# Pastas de compilação do Quartus (LSD)
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Ficheiros temporários e de backup
+*.bak
+*.qws
+*.vhd.bak
+
+# Ficheiros do VS Code ou SO
+.vscode/
+.DS_Store
